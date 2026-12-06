@@ -1,0 +1,29 @@
+.Page {
+    background-color:rgb(200,200,200);
+    border: 5px ridge rgb(1, 1, 1);
+    width: 15vw;
+    height: 15vw;
+    display:inline-flex;
+    flex-direction:column;
+    text-align:center;
+    vertical-align:top;
+    margin-right: 1vw;
+    border-radius: 17px;
+}
+.Page img {
+    width:80%;
+    aspect-ratio:1/1;
+    object-fit:contain;
+    flex-shrink: 0;
+}
+.Page p {
+    margin: 0;
+    aspect-ratio: 1/1;
+    font-size: 1.55vw;
+    font-weight:bolder;
+}
+
+#titre {
+    font-weight:bolder;
+    font-size: 2vw
+}
